@@ -1,0 +1,10 @@
+name: ara5943
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Water on the Property Guide — Guide to protecting springs and riparian forest (ARA 5943, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5943:
+    main: src/main.cr
